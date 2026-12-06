@@ -32,13 +32,13 @@
    * `describe(self)` — logs something like:
 
      ```
-     Name: Sayed Ali | Health: 80 | Level: 3
+     Name: Adam | Health: 80 | Level: 3
      ```
 
    * `takeDamage(self,amount)` — reduces `health` by `amount` and prints:
 
      ```
-     Sayed Ali takes 10 damage. Remaining health: 70
+     Adam takes 10 damage. Remaining health: 70
      ```
 
 ---
@@ -62,7 +62,7 @@
    * Logs:
 
      ```
-     Ammar attacks Sayed Ali for 20 damage!
+     Fares attacks Adam for 20 damage!
      ```
 
 ---
@@ -76,7 +76,7 @@
 
 * Prevent self-attack
 
-* If the target's health drops below 0, set it to 0 and print `"Sayed Ali has been defeated!"`
+* If the target's health drops below 0, set it to 0 and print `"Adam has been defeated!"`
 
 ---
 
@@ -96,7 +96,7 @@
    * print:
 
      ```
-     Ahmed heals Sayed Ali for 12 health!
+     Husain heals Adam for 12 health!
      ```
 
 ---
@@ -131,8 +131,8 @@ Add the following rules:
 
 ```
 2 warriors available:
-- Ammar (Health: 90)
-- Basem (Health: 120)
+- Fares (Health: 90)
+- Redha (Health: 120)
 ```
 
 ---
@@ -144,18 +144,18 @@ Add the following rules:
 1. Create the following characters:
 
 ```python
-w1 = Warrior("Ammar")
-w2 = Warrior("Basem")
-h1 = Healer("Ahmed")
-c1 = Character("Sayed Ali", 80, 2) # // just a regular character
+w1 = Warrior("Fares")
+w2 = Warrior("Redha")
+h1 = Healer("Husain")
+c1 = Character("Adam", 80, 2) # // just a regular character
 ```
 
 2. Simulate a battle:
 
-* Ammar attacks Sayed Ali
-* Basem attacks Sayed Ali
-* Ahmed heals Sayed Ali
-* Basem attacks Ahmed
-* Ahmed attempts to heal himself (should be blocked)
+* Fares attacks Adam
+* Redha attacks Adam
+* Husain heals Adam
+* Redha attacks Husain
+* Husain attempts to heal himself (should be blocked)
 
 3. Use `Warrior.listWarriors()` to show all warrior statuses.
